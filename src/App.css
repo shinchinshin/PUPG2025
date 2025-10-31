@@ -1,0 +1,14 @@
+#root {
+  text-align: center;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Anuphan:wght@100..700&display=swap");
+// <weight>: Use a value from 100 to 700
+// <uniquifier>: Use a unique and descriptive class name
+
+.anuphan-<uniquifier > {
+  font-family: "Anuphan", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
