@@ -26,7 +26,7 @@ export default function Mount3() {
           <h1 className="text-3xl text-bold text-white">
             แล้วฉันอยู่ตรงไหนในสมการนี้?
           </h1>
-          <b>ลองๆ จิ้มใน chart ดู</b>
+          <b>ลองๆ จิ้มๆ ใน chart ดู</b>
           <div className="content-center justify-items-center">
             <div>
               <svg
@@ -210,6 +210,7 @@ export default function Mount3() {
                   title={
                     <React.Fragment>
                       <div class="text-left w-auto h-auto p-4">
+                        <div className="text-2xl ">Here I am</div>
                         <div class="w-18">
                           <img src={pytlogo} alt="PYT" />
                         </div>

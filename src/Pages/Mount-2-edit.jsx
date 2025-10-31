@@ -46,6 +46,7 @@ const PYT = ({ className }) => (
       height="284"
       viewBox="0 0 1280 284"
       fill="none"
+      z-index="99"
       xmlns="http://www.w3.org/2000/svg"
     >
       <path
@@ -395,9 +396,9 @@ export default function Mount2edit() {
             id="step1"
             className="flex items-center justify-center min-h-screen p-8 md:p-12"
           >
-            <div className="max-w-md">
+            <div className="max-w-md p-16 bg-white text-black">
               <p>งานล่าสุดที่ไปคือ...</p>
-              <h2 className="text-3xl font-bold text-gray-300 mb-4 border-b-4">
+              <h2 className="text-3xl font-bold text-purple-400 mb-4 border-b-4">
                 Pong Yaeng Trail 2025
               </h2>
               <p className="text-lg">
@@ -413,7 +414,7 @@ export default function Mount2edit() {
             id="step2"
             className="flex items-center justify-center min-h-screen p-8 md:p-12"
           >
-            <div className="max-w-md">
+            <div className="max-w-md p-16 bg-white text-black">
               <h2 className="text-3xl font-bold text-orange-500 mb-4 border-b-4">
                 OCC
               </h2>
@@ -433,7 +434,7 @@ export default function Mount2edit() {
             id="step3"
             className="flex items-center justify-center min-h-screen p-8 md:p-12"
           >
-            <div className="max-w-md">
+            <div className="max-w-md p-16 bg-white text-black">
               <h2 className="text-3xl font-bold text-green-500 mb-4 border-b-4">
                 CCC
               </h2>
@@ -451,7 +452,7 @@ export default function Mount2edit() {
             id="step4"
             className="flex items-center justify-center min-h-screen p-8 md:p-12"
           >
-            <div className="max-w-md">
+            <div className="max-w-md p-16 bg-white text-black">
               <h2 className="text-3xl font-bold text-red-500 mb-4 border-b-4">
                 UTMB
               </h2>

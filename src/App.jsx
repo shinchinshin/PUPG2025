@@ -14,6 +14,7 @@ function App() {
       <div class="content-center">
         <Landing />
         <Intro />
+        {/* <Transition /> */}
         <Map />
         <Mount1 />
         <Mount2edit />

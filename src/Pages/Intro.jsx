@@ -10,8 +10,10 @@ function Intro() {
       <div class="flex flex-colcontent-center justify-center text-white text-2xl">
         <div class="font-body w-3xl">
           บันทึกประสบการณ์ของคนพยายามวิ่งๆ เลิกๆ มาหลายรอบ
-          <>อยู่ๆ ก็ดำริอยากจะไป UTMB ให้ได้ก่อน 40</>
+          <br /> อยู่ๆ ก็ดำริอยากจะไป UTMB ให้ได้ก่อน 40
+          <br />
           เลยลองมา visualize ดูว่าไองานที่เราวิ่งไป ถ้าเทียบกับงาน Major
+          <br />
           แล้วมันจะขนาดไหน
         </div>
       </div>
